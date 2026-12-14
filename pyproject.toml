@@ -1,0 +1,4 @@
+[project]
+name = "loqoz"
+version = "0.1.0"
+description = "loqoz: compact text utility for trim blocks (python)"
